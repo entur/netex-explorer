@@ -31,7 +31,7 @@
     "@entur/tokens": "^4.4.0",
     "@entur/tooltip": "^6.1.2",
     "@entur/typography": "^3.2.1",
-    "fast-xml-parser": "^5.12.0",
+    "fast-xml-parser": "^5.12.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
